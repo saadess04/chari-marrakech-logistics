@@ -1,0 +1,6 @@
+Warehouse_ID,District_Name,Role,Latitude,Longitude,Monthly_Rent_MAD,Daily_Fixed_Cost_MAD
+W1,Sidi Ghanem,Existing Central Warehouse (24h Baseline),31.6695,-8.0365,0,0.00
+W2,Massira,Candidate Dark Warehouse (West / Southwest),31.6285,-8.0580,3000,100.00
+W3,Sidi Youssef Ben Ali (SYBA),Candidate Dark Warehouse (South / Southeast),31.6085,-7.9745,2800,93.33
+W4,Daoudiate,Candidate Dark Warehouse (North / Center),31.6530,-7.9980,3500,116.67
+W5,Bab Doukkala / Gueliz,Candidate Dark Warehouse (Medina Gate / Center),31.6335,-8.0045,4000,133.33

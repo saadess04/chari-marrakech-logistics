@@ -1,0 +1,12 @@
+# Secrets & local files — never commit
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.DS_Store
+/tmp/
+*.venv/
+venv/
+
+# Generated artifacts
+Proposal_Explained_Step_by_Step.pdf
+make_explanation_pdf.py
